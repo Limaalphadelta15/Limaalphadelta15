@@ -1,58 +1,49 @@
-# Hi, I'm Gleb Moraru 👋
+# Gleb Moraru
 
-**Entry-level IT Support Analyst | Service Desk | 1st Line Support | London, UK**
+**IT Support | Service Desk | End-User Support**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gleb%20Moraru-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gleb-moraru-9a405a1a6)
-![Open to work](https://img.shields.io/badge/Open%20to-IT%20Support%20%26%20Service%20Desk%20roles-2ea44f)
-![Location](https://img.shields.io/badge/Based%20in-London%2C%20UK-555)
+London, UK · Open to IT Support and Service Desk opportunities
 
-I am moving into IT after five years in busy customer-facing hospitality roles. I like fixing problems for people and explaining them in plain language. I learn by building, so this profile is where I keep my home lab notes, scripts and small projects.
+[LinkedIn](https://www.linkedin.com/in/gleb-moraru-9a405a1a6)
 
-- Recently completed a work experience placement at **Tecknuovo**, a London technology consultancy (IT Support, Cyber Security and Full Stack Engineering teams)
-- Hold an **NCFE Level 3 Certificate in Cyber Security Principles** and completed an **IT Support Bootcamp** with Netcom Training
-- Studying at the **University of Central Lancashire (UCLan)**, most recently presenting on computing technology in telecommunications
-- Speak English, Italian and Russian
+Customer-focused IT support candidate with five years of experience helping people in fast-paced hospitality roles. I bring clear communication, practical troubleshooting and a calm, service-first approach. I have completed IT support training and a work experience placement across IT Support, Cyber Security and Full Stack Engineering.
 
-## What I work with
+## Experience and training
 
-| Area | Tools and skills |
+**IT Work Experience Placement · Tecknuovo · November 2026**
+
+- Reviewed a company MacBook for a new starter, including battery health, FileVault, firewall, updates and installed applications.
+- Created a device health checklist and fit-for-use recommendation.
+- Completed a Cyber Essentials readiness review for a fictional hotel and presented the findings in a concise technical brief.
+
+**Training**
+
+- NCFE Level 3 Certificate in Cyber Security Principles
+- IT Support Bootcamp · Netcom Training
+- Studying at the University of Central Lancashire (UCLan)
+
+## Technical skills
+
+| Area | Experience |
 |---|---|
-| End-user devices | Windows 10/11, macOS health and compliance checks, iOS and Android setup, PC hardware |
-| Linux | Daily driver: Omarchy (Arch + Hyprland). Also Linux Mint, Zorin OS, Kali, Parrot. Bash, package managers, users and sudo |
-| Boot and recovery | UEFI, GRUB, EFI boot order, multi-boot repair, Ventoy |
-| Networking | IP addressing, subnetting, DNS, DHCP, VLANs, Cisco Packet Tracer, Pi-hole |
-| Virtualisation | Proxmox VE (LXC containers), VirtualBox, VMware, Docker basics |
-| Security | Cyber Essentials, FileVault, firewalls, MFA, phishing awareness, GDPR |
-| Productivity | Microsoft 365, Microsoft Intune (exposure), Obsidian for documentation |
-| Automation and AI | Git and GitHub, GitHub Actions, AI coding assistants for scripting and documentation |
+| End-user support | Windows 10/11, macOS device checks, iOS and Android setup, PC hardware |
+| Operating systems | Linux desktop administration, Bash fundamentals, UEFI and GRUB troubleshooting |
+| Networking | IP addressing, subnetting, DNS, DHCP, VLANs, Cisco Packet Tracer |
+| Platforms | Proxmox VE and LXC, VirtualBox, VMware, Docker fundamentals |
+| Security practices | FileVault, firewalls, MFA, phishing awareness, Cyber Essentials, GDPR |
+| Productivity and documentation | Microsoft 365, Intune exposure, Git and GitHub |
 
-## Home lab
+## Hands-on learning
 
-- **Proxmox VE server** on a 32 GB laptop, running LXC containers for Docker, Pi-hole and an AI agent
-- **Pi-hole** for network-wide DNS filtering of ads and trackers
-- **Omarchy** (Arch + Hyprland) as my everyday desktop, configured and troubleshot from the terminal
-- **Arch Linux** installed by hand in VirtualBox: UEFI partitioning, pacstrap, GRUB, NetworkManager and a sudo user
-- **Boot repair** on a Windows, Zorin OS and Linux Mint multi-boot laptop, plus a Parrot OS dual boot with GRUB repair
-- **Security lab** with Kali and Parrot VMs and a Kali Linux VPS
-- **Cisco Packet Tracer** small office network with DHCP, inter-VLAN routing and Wi-Fi
+- Built and maintain a Proxmox home lab with LXC containers, Docker and Pi-hole.
+- Installed Arch Linux in a virtual machine and configured UEFI, GRUB, networking and user permissions.
+- Built a small-office network in Cisco Packet Tracer with DHCP, Wi-Fi and inter-VLAN routing.
+- Troubleshot boot and recovery issues across Windows and Linux installations.
 
-## Placement highlights (Tecknuovo, Nov 2026)
+## Currently developing
 
-IT Work Experience Placement at Tecknuovo, a London technology consultancy that builds and runs digital services for clients.
+Active Directory and Microsoft Entra ID, Microsoft 365 administration, Intune and service desk workflows.
 
-- Rotated through the IT Support, Cyber Security and Full Stack Engineering teams.
-- Audited a company MacBook before a new starter arrived: specification, battery health, FileVault encryption, firewall, software updates and installed apps.
-- Wrote a device health checklist and a fit-for-use recommendation for the team.
-- Completed a Cyber Essentials readiness review for a fictional hotel, covering the five controls, the gaps found, the fixes needed and estimated costs.
-- Presented the findings as a short technical brief written in plain language.
+## Additional
 
-## Next on my learning list
-
-- Active Directory and Microsoft Entra ID
-- Microsoft 365 administration and Intune
-- Ticketing systems and service desk workflows
-
-## Contact
-
-- LinkedIn: [linkedin.com/in/gleb-moraru-9a405a1a6](https://www.linkedin.com/in/gleb-moraru-9a405a1a6)
-- Open to IT Support and Service Desk roles in London
+Languages: English, Italian and Russian.
